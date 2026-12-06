@@ -17,6 +17,7 @@ jobs:
           unzip -q project.zip
           cp -a marketlar_starter/. .
           rm -rf marketlar_starter project.zip
+          sed -i "s/Widget _profile() => const ListView(/Widget _profile() => ListView(/" lib/main.dart
       - name: Install Flutter
         uses: subosito/flutter-action@v2
         with:
